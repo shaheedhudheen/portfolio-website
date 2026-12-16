@@ -1,0 +1,11 @@
+:HL["/portfolio-website/_next/static/chunks/1geg6x2ekustf.css","style"]
+:HL["/portfolio-website/_next/static/media/InterTight_Italic_var-s.p.1mq0at7oqosuk.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/portfolio-website/_next/static/media/InterTight_var-s.p.3da775pw-ht-g.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/portfolio-website/_next/static/media/JetBrainsMono_Italic_var-s.p.21ekvdjnh9ip4.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/portfolio-website/_next/static/media/JetBrainsMono_var-s.p.2zi1ojajef2ra.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/portfolio-website/_next/static/media/Michelangelus_Bold-s.p.2hat0ulhyo-tw.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/portfolio-website/_next/static/media/Michelangelus_BoldItalic-s.p.2g40frtaj4yve.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/portfolio-website/_next/static/media/Michelangelus_Italic-s.p.0-684ng1lr-ne.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/portfolio-website/_next/static/media/Michelangelus_Regular-s.p.2q7u6u5gtdw96.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"9LybNaEBCImPKBTCHKGsD","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
